@@ -1,0 +1,25 @@
+# SQLite database (generated at runtime)
+data/sentiment.db
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Env — contains Reddit credentials, NEVER commit
+.env
+
+# OS
+.DS_Store

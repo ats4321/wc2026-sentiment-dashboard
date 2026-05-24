@@ -1,0 +1,13 @@
+import os
+from pathlib import Path
+
+BASE_DIR = Path(__file__).parent.parent
+
+SCRAPE_INTERVAL_MINUTES = 15
+SCRAPE_TEAMS_PER_MINUTE = 4
+DB_PATH = str(BASE_DIR / "data" / "sentiment.db")
+POST_RETENTION_DAYS = 7
+POSTS_PER_TEAM = 25
+COMMENTS_PER_POST = 50
+TOP_POSTS_PER_SUBREDDIT = 5
+EXCERPT_MAX_LENGTH = 280
